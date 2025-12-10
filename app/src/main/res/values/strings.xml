@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">RemoteConfigNoFirebase</string>
+    <string name="login_com_google">Login com Google</string>
+    <string name="login_com_facebook">Login com Facebook</string>
+</resources>

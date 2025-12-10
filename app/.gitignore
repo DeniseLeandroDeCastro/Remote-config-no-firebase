@@ -1,0 +1,43 @@
+/build
+
+# Android
+*.iml
+.gradle/
+local.properties
+/.idea
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx/
+
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle files
+build/
+
+# Signing keys
+*.jks
+*.keystore
+
+# Windows
+Thumbs.db
+
+# Linux backup files
+*~
+
+# Google Services
+google-services.json
